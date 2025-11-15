@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="360" viewBox="0 0 560 360" fill="none">
+  <rect width="560" height="360" rx="8" fill="#F7F9FB"/>
+  <g fill="#0B4D6C" opacity="0.9">
+    <rect x="36" y="84" width="180" height="180" rx="6"/>
+    <rect x="236" y="44" width="280" height="240" rx="6"/>
+  </g>
+  <text x="36" y="32" font-family="Merriweather, Georgia, serif" font-size="20" fill="#0B4D6C">Modern Loft — Proyecto 5</text>
+</svg>

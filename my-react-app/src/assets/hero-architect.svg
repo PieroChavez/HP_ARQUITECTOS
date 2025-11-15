@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="800" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <rect width="1200" height="800" fill="#F7F9FB"/>
+  <g transform="translate(120 80)" fill="#0B4D6C">
+    <rect x="0" y="180" width="260" height="380" rx="6" fill="#0B4D6C" opacity="0.95"/>
+    <rect x="280" y="120" width="200" height="440" rx="6" fill="#0B4D6C" opacity="0.85"/>
+    <rect x="500" y="220" width="320" height="340" rx="6" fill="#0B4D6C" opacity="0.9"/>
+  </g>
+  <g transform="translate(140 110)" stroke="#fff" stroke-width="6" opacity="0.18">
+    <rect x="0" y="180" width="260" height="380" rx="4" stroke-linejoin="round"/>
+    <rect x="280" y="120" width="200" height="440" rx="4" stroke-linejoin="round"/>
+    <rect x="500" y="220" width="320" height="340" rx="4" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(60 520)" fill="#F1C27D" opacity="0.95">
+    <rect x="0" y="0" width="1120" height="40" rx="8"/>
+  </g>
+  <text x="120" y="90" font-family="Merriweather, Georgia, serif" font-size="38" fill="#0B4D6C" opacity="0.9">Proyecto — Vivienda Unifamiliar</text>
+</svg>
